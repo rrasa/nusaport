@@ -1,0 +1,6 @@
+.env*
+.vercel/
+__pycache__/
+*.csv
+*.json
+.ipynb_checkpoints/

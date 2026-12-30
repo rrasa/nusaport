@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NUSAPORT · Maritime Intelligence</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap"><a class="logo" href="#peta"><svg width="40" height="40" viewBox="0 0 40 40"><path fill="#35e6fc" d="M2 25 18 3v17L2 27zm19-14 14 14-14-5zM1 31q10-10 22-5 9 4 16-2-6 11-19 6Q11 27 1 34z"/><path fill="#069cff" d="M5 37q7-7 16-4t15-1q-6 8-16 4T5 37"/></svg>NUSA<b>PORT</b></a>
+<nav><a href="#peta">Peta Maritim</a><a href="#kapal">Armada</a><a href="#pelabuhan">Pelabuhan</a><a href="#analisis">Analisis</a></nav>
+<button id="info" data-icon="db">Sumber Data</button></div></header>
+<main class="wrap">
+<div class="heading"><h1>Monitor Maritim</h1><label data-icon="calendar"><select id="period" aria-label="Periode statistik"><option value="31">1 – 31 Des 2025</option><option value="14">18 – 31 Des 2025</option><option value="7">25 – 31 Des 2025</option></select></label></div>
+<div id="metrics"></div>
+<section id="mapbox">
+<canvas id="base"></canvas><canvas id="sea" aria-label="Peta Indonesia. Pilih kapal atau pelabuhan, atau gunakan daftar di bawah peta."></canvas>
+<div id="layers"><button data-icon="ship">Kapal</button><button data-icon="heat">Kepadatan</button><button data-icon="net">Jaringan</button></div>
+<div id="badge"></div>
+<div id="tools"><button id="full" data-icon="full" title="Perbesar peta"></button><button id="plus" title="Perbesar">+</button><button id="minus" title="Perkecil">−</button><button id="reset" data-icon="target" title="Atur ulang posisi"></button></div>
+<div id="tip" hidden></div>
+<div id="legend"></div><div id="player"><button id="play" title="Jeda animasi"></button><button id="speed">1×</button></div>
+</section>
+<section id="results"></section>
+<footer>NUSAPORT &nbsp; / &nbsp; Maritime Intelligence <span>Muhammad Rasya Samrid Pratama</span></footer>
+</main>
+<dialog><button id="close" aria-label="Tutup">×</button><div id="detail"></div></dialog>
+<script src="data.js"></script><script src="land.js"></script><script src="app.js"></script>
+<script src="ui.js"></script></html>
