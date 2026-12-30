@@ -1,6 +1,6 @@
 # NUSAPORT — Maritime Intelligence
 
-[Buka dashboard](https://nusaport-rrasa.vercel.app/) · [Notebook Kaggle](https://www.kaggle.com/code/rasyasamrid/nusaport-indonesia-port-calls-and-vessel-simulation) · [Notebook lokal](nusaport.ipynb)
+[Buka dashboard](https://nusaport-rrasa.vercel.app/) · [Notebook Kaggle](https://www.kaggle.com/code/rasyasamrid/nusaport-indonesia-port-calls-and-simulation) · [Notebook lokal](nusaport.ipynb)
 
 Bagaimana pola kunjungan kapal di 20 pelabuhan Indonesia? Peta ini memisahkan data aktivitas historis dari simulasi pergerakan kapal, muatan dan keterlambatan. Tanjung Priok dan Surabaya mencatat 1.437 dari 3.544 kunjungan dalam sampel Desember 2025.
 
@@ -31,3 +31,4 @@ build.py menyimpan data dan hasil model di data.js. coast.py menulis land.js. Pe
 - DBSCAN membandingkan log1p rerata dan simpangan baku jumlah kunjungan harian (eps 0,32 dan min_samples 3). Hasil satu kelompok dan tujuh titik di luar kelompok pada sampel ini. Tidak ada klaim bahwa titik tersebut bermasalah.
 - XGBoost mempelajari rumus sintetis untuk keterlambatan pada sisa 120 mil laut. Fitur mencakup kecepatan aktual dan rencana, deviasi, serta aktivitas tujuan. Uji 1.000 skenario terpisah setelah pelatihan 5.000 skenario dari generator sama, seed 29. MAE sekitar 0,43 jam hanya menggambarkan simulasi. Perlu pasangan ETA terjadwal dan kedatangan aktual serta uji temporal untuk validasi lapangan.
 - Isolation Forest mendeteksi kombinasi tidak lazim antara deviasi lintasan dan selisih kecepatan dengan contamination 0,025. Deviasi adalah input skenario, tidak diukur dari posisi animasi. Status anomali diutamakan jika prediksi keterlambatan juga ≥ 2 jam. Belum ada label insiden aktual.
+
